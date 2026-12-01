@@ -3,7 +3,7 @@
 
 exporters:
   otlp_grpc/explorviz_collector:
-    endpoint: otel-collector:55678
+    endpoint: otel-collector:4317
     tls:
       insecure: true
 
